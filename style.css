@@ -1,0 +1,54 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: 'Times New Roman', Times, serif;
+    background: rgb(83, 203, 83);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.card{
+    height: 400px;
+    width: 450px;
+    background-color: rgba(255,255,255,0.2);
+    color:rgb(0, 87, 0) ;
+    border-radius: 12px;
+    padding: 25px ;
+    box-shadow: 0 0 15px rgba(0,0,0,0.1);
+  
+}
+
+h1{
+    text-align: center;
+    margin-bottom: 20px;
+    color: #005700;
+}
+
+.row{
+    display: flex;
+    justify-content: space-between; 
+    align-items: center;
+    margin: 15px 0;
+}
+
+#input{
+    width: 55%;
+    padding: 10px 15px;
+    border-radius: 6px;
+    border: 2px solid #007300;
+    outline: none;
+    font-size: 16px;
+}
+
+label{
+    font-size: 18px;
+    font-weight: bold;
+    color: #004d00;
+}
+
